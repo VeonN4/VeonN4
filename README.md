@@ -54,7 +54,7 @@ Currently building random things...
 ## Playtime
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-63%20hrs%2010%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-96%20hrs%202%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -62,69 +62,65 @@ Currently building random things...
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-TypeScript               3 hrs 56 mins       ████████████████░░░░░░░░░   64.16 % 
-JSON                     52 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.20 % 
-Other                    29 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.87 % 
-Markdown                 27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.53 % 
-TSConfig                 9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.47 % 
+Other                    3 hrs 32 mins       ██████████████░░░░░░░░░░░   57.25 % 
+Markdown                 1 hr 5 mins         ████░░░░░░░░░░░░░░░░░░░░░   17.69 % 
+Go                       58 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.77 % 
+YAML                     18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
+JSON                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.52 % 
 
 🔥 Editors: 
-VS Code                  5 hrs 11 mins       █████████████████████░░░░   84.53 % 
-OMP                      27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.56 % 
-OpenCode                 21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.77 % 
-Opencode Cli             7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.14 % 
+VS Code                  4 hrs 35 mins       ███████████████████░░░░░░   74.17 % 
+Antigravity Desktop      1 hr 31 mins        ██████░░░░░░░░░░░░░░░░░░░   24.77 % 
+OpenCode                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
 
 🐱‍💻 Projects: 
-coalition                6 hrs 8 mins        █████████████████████████   99.95 % 
-web                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
-admin                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
-components               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-backend                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+moneta                   3 hrs 57 mins       ████████████████░░░░░░░░░   63.88 % 
+Unknown Project          57 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.62 % 
+nyawit-kontol            27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.37 % 
+patch_archive.py         23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.26 % 
+redacted.md              16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.32 % 
 
 💻 Operating System: 
-Windows                  6 hrs 8 mins        █████████████████████████   100.00 % 
+Windows                  6 hrs 11 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 47 mins (61.57%)
+⏱ AI Coding Time: 6 hrs 8 mins (99.19%)
 
-✍️ 938 lines written by AI, 378 lines written by hand (71.28% AI-written)
+✍️ 0 lines written by AI, 2 lines written by hand (0.0% AI-written)
 
-🔤 32,604,147 Input Tokens, 156,569 Output Tokens
+🔤 596,804 Input Tokens, 151,668 Output Tokens
 
-💵 $73.33 Estimated AI Cost This Week
+💵 $18.73 Estimated AI Cost This Week
 
-🧠 445 AI Sessions, 70 AI Prompts
+🧠 48 AI Sessions, 48 AI Prompts
 
-GLM                      407 lines           ███████████░░░░░░░░░░░░░░   43.39 % 
-Gemini                   337 lines           █████████░░░░░░░░░░░░░░░░   35.93 % 
-OMP                      110 lines           ███░░░░░░░░░░░░░░░░░░░░░░   11.73 % 
-Vscode                   42 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   04.48 % 
-Spark                    30 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   03.20 % 
+DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 71.28% of written lines came from AI
-📝 Concise Prompter — average 87 characters per prompt
-🎯 One-Shot Prompter — average 0 prompts per session
-🚀 High AI Trust — 42.31% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 144 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               14 repos            ████████░░░░░░░░░░░░░░░░░   32.56 % 
-Blade                    4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.30 % 
-PHP                      4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.30 % 
-Dart                     3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.98 % 
-Astro                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
+TypeScript               17 repos            █████████░░░░░░░░░░░░░░░░   35.42 % 
+PHP                      5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.42 % 
+Dart                     3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
+Go                       1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
+Astro                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
 ```
 
 
 
 
- Last Updated on 31/10/2026 21:46:04 UTC
+ Last Updated on 29/11/2026 03:19:05 UTC
 <!--END_SECTION:waka-->
 
 ---

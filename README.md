@@ -62,47 +62,48 @@ Currently building random things...
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    3 hrs 32 mins       ██████████████░░░░░░░░░░░   57.25 % 
-Markdown                 1 hr 5 mins         ████░░░░░░░░░░░░░░░░░░░░░   17.69 % 
-Go                       58 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.77 % 
-YAML                     18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
-JSON                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.52 % 
+Other                    3 hrs 42 mins       ██████████░░░░░░░░░░░░░░░   40.08 % 
+Markdown                 3 hrs 19 mins       █████████░░░░░░░░░░░░░░░░   36.01 % 
+Go                       58 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.57 % 
+YAML                     18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.31 % 
+TypeScript               17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.19 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 35 mins       ███████████████████░░░░░░   74.17 % 
-Antigravity Desktop      1 hr 31 mins        ██████░░░░░░░░░░░░░░░░░░░   24.77 % 
-OpenCode                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
+VS Code                  5 hrs 45 mins       ████████████████░░░░░░░░░   62.39 % 
+Opencode Cli             1 hr 47 mins        █████░░░░░░░░░░░░░░░░░░░░   19.47 % 
+Antigravity Desktop      1 hr 31 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.60 % 
+OpenCode                 8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.55 % 
 
 🐱‍💻 Projects: 
-moneta                   3 hrs 57 mins       ████████████████░░░░░░░░░   63.88 % 
-Unknown Project          57 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.62 % 
-nyawit-kontol            27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.37 % 
-patch_archive.py         23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.26 % 
-redacted.md              16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.32 % 
+moneta                   3 hrs 57 mins       ███████████░░░░░░░░░░░░░░   42.81 % 
+Lobej                    3 hrs               ████████░░░░░░░░░░░░░░░░░   32.53 % 
+Unknown Project          57 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.47 % 
+nyawit-kontol            27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
+patch_archive.py         23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 % 
 
 💻 Operating System: 
-Windows                  6 hrs 11 mins       █████████████████████████   100.00 % 
+Windows                  9 hrs 14 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 8 mins (99.19%)
+⏱ AI Coding Time: 8 hrs 41 mins (94.05%)
 
-✍️ 0 lines written by AI, 2 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 248 lines written by hand (0.0% AI-written)
 
-🔤 596,804 Input Tokens, 151,668 Output Tokens
+🔤 4,225,134 Input Tokens, 1,158,409 Output Tokens
 
-💵 $18.73 Estimated AI Cost This Week
+💵 $386.96 Estimated AI Cost This Week
 
-🧠 48 AI Sessions, 48 AI Prompts
+🧠 50 AI Sessions, 62 AI Prompts
 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 144 characters per prompt
+📝 Concise Prompter — average 156 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
@@ -120,7 +121,7 @@ Astro                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 30/11/2026 00:33:53 UTC
+ Last Updated on 01/12/2026 08:36:46 UTC
 <!--END_SECTION:waka-->
 
 ---

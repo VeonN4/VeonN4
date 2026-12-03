@@ -54,7 +54,7 @@ Currently building random things...
 ## Playtime
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-98%20hrs%2035%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-99%20hrs%2057%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -62,48 +62,47 @@ Currently building random things...
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    3 hrs 42 mins       ██████████░░░░░░░░░░░░░░░   40.08 % 
-Markdown                 3 hrs 19 mins       █████████░░░░░░░░░░░░░░░░   36.01 % 
-Go                       58 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.57 % 
-YAML                     18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.31 % 
-TypeScript               17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.19 % 
+Other                    3 hrs 16 mins       ███████████░░░░░░░░░░░░░░   42.09 % 
+Markdown                 2 hrs 8 mins        ███████░░░░░░░░░░░░░░░░░░   27.43 % 
+Go                       59 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.73 % 
+YAML                     28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.04 % 
+TypeScript               17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.77 % 
 
 🔥 Editors: 
-VS Code                  5 hrs 45 mins       ████████████████░░░░░░░░░   62.39 % 
-Opencode Cli             1 hr 47 mins        █████░░░░░░░░░░░░░░░░░░░░   19.47 % 
-Antigravity Desktop      1 hr 31 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.60 % 
-OpenCode                 8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.55 % 
+VS Code                  5 hrs 47 mins       ███████████████████░░░░░░   74.19 % 
+Opencode Cli             1 hr 47 mins        ██████░░░░░░░░░░░░░░░░░░░   23.06 % 
+Antigravity Desktop      8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
+OpenCode                 4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.98 % 
 
 🐱‍💻 Projects: 
-moneta                   3 hrs 57 mins       ███████████░░░░░░░░░░░░░░   42.81 % 
-Lobej                    3 hrs               ████████░░░░░░░░░░░░░░░░░   32.53 % 
-Unknown Project          57 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.47 % 
-nyawit-kontol            27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
-patch_archive.py         23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 % 
+moneta                   4 hrs 14 mins       ██████████████░░░░░░░░░░░   54.46 % 
+Lobej                    3 hrs               ██████████░░░░░░░░░░░░░░░   38.52 % 
+Unknown Project          30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.48 % 
+opencode                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
 
 💻 Operating System: 
-Windows                  9 hrs 14 mins       █████████████████████████   100.00 % 
+Windows                  7 hrs 47 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 41 mins (94.05%)
+⏱ AI Coding Time: 7 hrs 13 mins (92.69%)
 
-✍️ 0 lines written by AI, 248 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 247 lines written by hand (0.0% AI-written)
 
-🔤 4,225,134 Input Tokens, 1,158,409 Output Tokens
+🔤 3,901,480 Input Tokens, 1,081,401 Output Tokens
 
-💵 $386.96 Estimated AI Cost This Week
+💵 $369.64 Estimated AI Cost This Week
 
-🧠 50 AI Sessions, 62 AI Prompts
+🧠 38 AI Sessions, 37 AI Prompts
 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 156 characters per prompt
+📝 Concise Prompter — average 176 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
@@ -121,7 +120,7 @@ Astro                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 02/12/2026 15:12:37 UTC
+ Last Updated on 03/12/2026 19:45:29 UTC
 <!--END_SECTION:waka-->
 
 ---

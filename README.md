@@ -62,46 +62,45 @@ Currently building random things...
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Markdown                 3 hrs 19 mins       ██████████████░░░░░░░░░░░   54.23 % 
-Other                    1 hr 56 mins        ████████░░░░░░░░░░░░░░░░░   31.75 % 
-TypeScript               17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
-Text                     14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.90 % 
-YAML                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
+Other                    2 hrs 7 mins        ████████████░░░░░░░░░░░░░   47.66 % 
+Markdown                 1 hr 46 mins        ██████████░░░░░░░░░░░░░░░   39.94 % 
+Java                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
+YAML                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.73 % 
+Bash                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 58 mins       ████████████░░░░░░░░░░░░░   48.51 % 
-Opencode Cli             1 hr 47 mins        ███████░░░░░░░░░░░░░░░░░░   29.31 % 
-Antigravity Desktop      1 hr 17 mins        █████░░░░░░░░░░░░░░░░░░░░   20.94 % 
-OpenCode                 4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
+VS Code                  2 hrs 57 mins       █████████████████░░░░░░░░   66.53 % 
+Antigravity Desktop      1 hr 24 mins        ████████░░░░░░░░░░░░░░░░░   31.70 % 
+OpenCode                 4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
 
 🐱‍💻 Projects: 
-moneta                   3 hrs 5 mins        █████████████░░░░░░░░░░░░   50.34 % 
-Lobej                    3 hrs               ████████████░░░░░░░░░░░░░   48.97 % 
-opencode                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.68 % 
+moneta                   3 hrs 5 mins        █████████████████░░░░░░░░   69.43 % 
+ComfySetup               49 mins             █████░░░░░░░░░░░░░░░░░░░░   18.67 % 
+Lobej                    31 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.90 % 
 
 💻 Operating System: 
-Windows                  6 hrs 8 mins        █████████████████████████   100.00 % 
+Windows                  4 hrs 26 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 28 mins (89.36%)
+⏱ AI Coding Time: 4 hrs 8 mins (93.28%)
 
-✍️ 0 lines written by AI, 246 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 25 lines written by hand (0.0% AI-written)
 
-🔤 4,389,296 Input Tokens, 1,060,009 Output Tokens
+🔤 872,534 Input Tokens, 90,873 Output Tokens
 
-💵 $371.22 Estimated AI Cost This Week
+💵 $7.23 Estimated AI Cost This Week
 
-🧠 21 AI Sessions, 22 AI Prompts
+🧠 24 AI Sessions, 17 AI Prompts
 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 188 characters per prompt
+📝 Concise Prompter — average 136 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
@@ -109,17 +108,17 @@ Gemini                   0 lines             ░░░░░░░░░░░�
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               18 repos            █████████░░░░░░░░░░░░░░░░   36.73 % 
-PHP                      5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
-Dart                     3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.12 % 
-Go                       1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
-Astro                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
+TypeScript               18 repos            █████████░░░░░░░░░░░░░░░░   36.00 % 
+PHP                      5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
+Shell                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
+Go                       1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
+Astro                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
 ```
 
 
 
 
- Last Updated on 07/12/2026 00:26:51 UTC
+ Last Updated on 08/12/2026 06:09:45 UTC
 <!--END_SECTION:waka-->
 
 ---

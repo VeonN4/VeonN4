@@ -62,46 +62,22 @@ Currently building random things...
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Markdown                 40 mins             █████████████░░░░░░░░░░░░   50.08 % 
-Other                    19 mins             ██████░░░░░░░░░░░░░░░░░░░   24.27 % 
-Java                     15 mins             █████░░░░░░░░░░░░░░░░░░░░   18.81 % 
-Bash                     4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
-PowerShell               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.78 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-VS Code                  1 hr 9 mins         █████████████████████░░░░   84.96 % 
-Antigravity Desktop      7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.25 % 
-OpenCode                 4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.79 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-ComfySetup               49 mins             ███████████████░░░░░░░░░░   61.08 % 
-Lobej                    31 mins             ██████████░░░░░░░░░░░░░░░   38.92 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Windows                  1 hr 21 mins        █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 12 mins (89.33%)
-
-✍️ 0 lines written by AI, 25 lines written by hand (0.0% AI-written)
-
-🔤 111,568 Input Tokens, 37,605 Output Tokens
-
-💵 $4.23 Estimated AI Cost This Week
-
-🧠 5 AI Sessions, 9 AI Prompts
-
-DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 108 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in TypeScript** 
@@ -117,7 +93,7 @@ Astro                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 14/12/2026 08:04:42 UTC
+ Last Updated on 15/12/2026 14:14:48 UTC
 <!--END_SECTION:waka-->
 
 ---
